@@ -1,0 +1,6 @@
+# Project exclude paths
+/enrollment-master/ms-course/target/
+/enrollment-master/ms-discovery/target/
+/enrollment-master/ms-enrollment/target/
+/enrollment-master/ms-gateway/target/
+/enrollment-master/ms-student/target/
